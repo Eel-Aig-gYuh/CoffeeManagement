@@ -1,0 +1,17 @@
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\bin\Debug\net8.0\CoffeeShopManagement.Infrastructure.deps.json
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\bin\Debug\net8.0\CoffeeShopManagement.Infrastructure.runtimeconfig.json
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\bin\Debug\net8.0\CoffeeShopManagement.Infrastructure.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\bin\Debug\net8.0\CoffeeShopManagement.Infrastructure.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\bin\Debug\net8.0\CoffeeShopManagement.Domain.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\bin\Debug\net8.0\CoffeeShopManagement.Domain.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeSh.FC97541B.Up2Date
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\refint\CoffeeShopManagement.Infrastructure.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\CoffeeShopManagement.Infrastructure.genruntimeconfig.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Infrastructure\obj\Debug\net8.0\ref\CoffeeShopManagement.Infrastructure.dll

@@ -1,0 +1,5 @@
+@CoffeeShopManagement.Api_HostAddress = http://localhost:5174
+
+Accept: application/json
+
+###

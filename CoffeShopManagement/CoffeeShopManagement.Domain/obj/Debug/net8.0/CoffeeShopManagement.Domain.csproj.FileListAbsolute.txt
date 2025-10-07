@@ -1,0 +1,11 @@
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\CoffeeShopManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\CoffeeShopManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\CoffeeShopManagement.Domain.AssemblyInfo.cs
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\CoffeeShopManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\bin\Debug\net8.0\CoffeeShopManagement.Domain.deps.json
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\bin\Debug\net8.0\CoffeeShopManagement.Domain.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\bin\Debug\net8.0\CoffeeShopManagement.Domain.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\CoffeeShopManagement.Domain.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\refint\CoffeeShopManagement.Domain.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\CoffeeShopManagement.Domain.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Domain\obj\Debug\net8.0\ref\CoffeeShopManagement.Domain.dll

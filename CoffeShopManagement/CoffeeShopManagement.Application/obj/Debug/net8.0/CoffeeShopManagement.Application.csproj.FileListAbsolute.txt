@@ -1,0 +1,17 @@
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Application.deps.json
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Application.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Application.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Domain.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Infrastructure.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Domain.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\bin\Debug\net8.0\CoffeeShopManagement.Infrastructure.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.csproj.AssemblyReference.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.AssemblyInfoInputs.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.AssemblyInfo.cs
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeSh.B107ECEA.Up2Date
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\refint\CoffeeShopManagement.Application.dll
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\CoffeeShopManagement.Application.pdb
+C:\Users\giahu\Documents\CoffeShopManagement\CoffeeShopManagement.Application\obj\Debug\net8.0\ref\CoffeeShopManagement.Application.dll
